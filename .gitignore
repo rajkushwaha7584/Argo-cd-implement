@@ -1,15 +1,43 @@
-# OS
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+argocd-port.log
 
-# Editor
+# Environment / secrets
+.env
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.jks
+
+# Kubernetes sensitive files
+*kubeconfig*
+*.kubeconfig
+*secret*.yaml
+*secrets*.yaml
+
+# Helm downloaded files
+get_helm.sh
+*.tgz
+*.tar.gz
+*.sha256
+helm-*
+
+# Kubectl binary/downloads
+kubectl
+kubectl.sha256
+
+# Docker / build files
+node_modules/
+dist/
+build/
+target/
+.cache/
+
+# OS/editor files
+.DS_Store
 .vscode/
 .idea/
 *.swp
-
-# Local env files
-.env
-.env.local
-
-# Logs
-*.log
+*.tmp

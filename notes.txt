@@ -1,0 +1,6 @@
+kubectl get pods -n task04
+kubectl get svc -n task04
+kubectl get ingress -n task04
+kubectl get configmap -n task04
+curl http://localhost/health
+curl http://localhost/api/skills
